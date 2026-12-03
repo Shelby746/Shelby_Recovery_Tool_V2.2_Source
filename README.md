@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/screenshots/shelby_flash_loaded.png" alt="Shelby Recovery Tool 2.2: scatter firmware loaded with the partition table and flash controls" width="860" />
+</p>
+
 <h1 align="center">Shelby Recovery Tool 2.2</h1>
 
 <p align="center">
@@ -17,6 +21,7 @@
   <a href="../../releases">Releases</a> &nbsp;·&nbsp;
   <a href="#about-the-tool">About</a> &nbsp;·&nbsp;
   <a href="#pages">Pages</a> &nbsp;·&nbsp;
+  <a href="#download">Download</a> &nbsp;·&nbsp;
   <a href="#setup">Setup</a> &nbsp;·&nbsp;
   <a href="#drivers-and-detection">Drivers</a> &nbsp;·&nbsp;
   <a href="#license">License</a>
@@ -205,6 +210,24 @@ drawn in code. Bundled tools and fonts keep their own notices in the repository.
 Bug reports are easier to act on with the session log from `data\logs` and the
 scatter file name. Check the log for a serial number or account name before
 posting it.
+
+## Download
+
+| Artifact | Size | SHA-256 |
+| --- | --- | --- |
+| [`Shelby_REC_Tool_v2.2_source.zip`](https://github.com/Shelby746/Shelby_Recovery_Tool_V2.2_Source/releases/download/v2.2.0/Shelby_REC_Tool_v2.2_source.zip) | 149.1 MB | `2fe1823656670802a85b4452212a0c1b2d64e7b43ef22590348a2bdeeeb06524` |
+| [`Shelby_REC_Tool_source.zip`](https://github.com/Shelby746/Shelby_Recovery_Tool_V2.2_Source/releases/download/v2.2.0/Shelby_REC_Tool_source.zip) | 18.8 MB | `33565bcddac313c4487287517a87b7d45d0caffa6f8f53f80b3794795357f7c8` |
+
+The full archive contains the Python source, `tools/`, the DA library and the
+compiled `dist\Shelby_Recovery_Tool_v2.2.exe`. The smaller archive leaves out the
+compiled EXE and the PyInstaller build output.
+
+```powershell
+Get-FileHash .\Shelby_REC_Tool_v2.2_source.zip -Algorithm SHA256
+```
+
+The source tree is also committed in this repository; binary build output is not
+tracked.
 
 ## Setup
 
@@ -396,6 +419,16 @@ be overridden with `paths.da_dir`.
 Built and tested on Windows 11 with Python 3.13.17, PySide6 6.12.0,
 PyInstaller 6.22.3 and Pillow 13.0.0. The source and frozen self-tests both pass
 all 24 checks.
+
+## Related builds
+
+| Build | Platform | Where |
+| --- | --- | --- |
+| Shelby Recovery Tool 2.0 | Android | [Trial APK](https://github.com/Shelby746/shelby-recovery-tool-android) |
+| Shelby Recovery ADB Tool 1.9 | Android | [Source and signed APKs](https://github.com/Shelby746/Shelby-Recovery-ADB-Tool-v1.9-Android-ADB-Fastboot-Utility-Full-Source-Code) |
+| Shelby Recovery Tool 1.0.0 | Linux x64 | [Electron bundle](https://github.com/Shelby746/shelby-recovery-tool-linux-version) |
+| Shelby Recovery Tool 1.0.0 | Windows x64 | [Initial portable release](https://github.com/Shelby746/Shelby-Recovery-Tool-v1.0.0-Full-Portable-Edition-Initial-Release) |
+| SHELBY VIBECODER 02 | Windows x64 | [Desktop agent console](https://github.com/Shelby746/Shelby-VibeCode-21) |
 
 ---
 
