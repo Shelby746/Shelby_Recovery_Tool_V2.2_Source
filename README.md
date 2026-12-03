@@ -1,11 +1,28 @@
-# Shelby Recovery Tool 2.2
+<h1 align="center">Shelby Recovery Tool 2.2</h1>
 
-MediaTek flashing and Android recovery in one Windows window.
+<p align="center">
+  MediaTek flashing and Android recovery in one Windows window.<br />
+  Scatter firmware, Fastboot, GSI installs, root images and Transsion debloat.
+</p>
 
-Windows 10 / 11 | Python 3.11+ | PySide6 | single portable EXE
+<p align="center">
+  <img src="https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-0078D4?style=flat-square" alt="Windows 10/11 x64" />
+  <img src="https://img.shields.io/badge/python-3.11%2B-3776AB?style=flat-square" alt="Python 3.11+" />
+  <img src="https://img.shields.io/badge/GUI-PySide6-41CD52?style=flat-square" alt="PySide6" />
+  <img src="https://img.shields.io/badge/build-PyInstaller-FFD43B?style=flat-square" alt="PyInstaller" />
+  <img src="https://img.shields.io/badge/license-MIT-2ea44f?style=flat-square" alt="MIT license" />
+</p>
 
-[About](#about-the-tool) | [Home screen](#the-home-screen) | [Pages](#pages) |
-[Developer](#developer) | [Setup](#setup) | [Drivers](#drivers-and-detection)
+<p align="center">
+  <a href="../../releases">Releases</a> &nbsp;·&nbsp;
+  <a href="#about-the-tool">About</a> &nbsp;·&nbsp;
+  <a href="#pages">Pages</a> &nbsp;·&nbsp;
+  <a href="#setup">Setup</a> &nbsp;·&nbsp;
+  <a href="#drivers-and-detection">Drivers</a> &nbsp;·&nbsp;
+  <a href="#license">License</a>
+</p>
+
+---
 
 ## About the tool
 
@@ -375,3 +392,10 @@ be overridden with `paths.da_dir`.
 Built and tested on Windows 11 with Python 3.13.17, PySide6 6.12.0,
 PyInstaller 6.22.3 and Pillow 13.0.0. The source and frozen self-tests both pass
 all 24 checks.
+
+---
+
+## License
+
+MIT — see [LICENSE](LICENSE). Bundled third-party tools and fonts keep their own
+notices as listed under [Credits](#credits).
