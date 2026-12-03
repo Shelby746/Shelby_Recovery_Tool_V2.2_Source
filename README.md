@@ -355,6 +355,10 @@ build.bat                   build script
 requirements.txt
 ```
 
+The compiled `Shelby_Recovery_Tool_v2.2.exe` and the source archive are published
+on [Releases](../../releases). PyInstaller output (`build/`, `dist/`) and Python
+bytecode are not tracked.
+
 ## Bundled tools
 
 - `adb.exe`, `fastboot.exe` and the two AdbWin DLLs from Android

@@ -1,0 +1,28 @@
+# UTF-8
+VSVersionInfo(
+  ffi=FixedFileInfo(
+    filevers=(2, 2, 0, 0),
+    prodvers=(2, 2, 0, 0),
+    mask=0x3f,
+    flags=0x0,
+    OS=0x40004,
+    fileType=0x1,
+    subtype=0x0,
+    date=(0, 0)
+  ),
+  kids=[
+    StringFileInfo([
+      StringTable(
+        '040904B0',
+        [StringStruct('CompanyName', 'Shelby'),
+         StringStruct('FileDescription', 'Shelby Recovery Tool'),
+         StringStruct('FileVersion', '2.2.0.0'),
+         StringStruct('InternalName', 'Shelby_Recovery_Tool_v2.2'),
+         StringStruct('LegalCopyright', 'Shelby Recovery Tool contributors. Third-party notices bundled.'),
+         StringStruct('OriginalFilename', 'Shelby_Recovery_Tool_v2.2.exe'),
+         StringStruct('ProductName', 'Shelby Recovery Tool'),
+         StringStruct('ProductVersion', '2.2')])
+    ]),
+    VarFileInfo([VarStruct('Translation', [1033, 1200])])
+  ]
+)

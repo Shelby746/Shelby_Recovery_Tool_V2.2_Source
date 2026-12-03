@@ -1,0 +1,43 @@
+{
+  "schema": 4,
+  "appearance": {
+    "theme": "amoled",
+    "accent": "#FFFFFF",
+    "custom_themes": [],
+    "font_family": "IBM Plex Mono",
+    "font_size": 10
+  },
+  "paths": {
+    "platform_tools_dir": "",
+    "antumbra_path": "",
+    "da_dir": "",
+    "log_dir": ""
+  },
+  "behaviour": {
+    "auto_refresh": true,
+    "refresh_interval": 3.0,
+    "confirm_destructive": true,
+    "ask_log_folder": false,
+    "save_screenshots": true,
+    "max_console_lines": 6000,
+    "auto_open_last_page": false,
+    "animations": true
+  },
+  "ui": {
+    "last_page": "flash",
+    "window_geometry": "",
+    "window_state": "",
+    "console_width": 470,
+    "reveal_serial": false
+  },
+  "recent": {
+    "vbmeta": "",
+    "empty_image": "",
+    "system_image": "",
+    "boot_image": "",
+    "scatter": "",
+    "da_file": "",
+    "firmware_folder": "",
+    "backup_folder": ""
+  }
+}

@@ -1,0 +1,8 @@
+# Runtime
+PySide6==6.12.0
+
+# Build tooling
+PyInstaller==6.22.3
+
+# Only needed to regenerate assets/icons/app.ico
+Pillow==13.0.0
