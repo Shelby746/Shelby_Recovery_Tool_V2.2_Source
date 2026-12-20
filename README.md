@@ -1,6 +1,10 @@
-<p align="center">
-  <img src="docs/screenshots/shelby_flash_loaded.png" alt="Shelby Recovery Tool 2.2: scatter firmware loaded with the partition table and flash controls" width="860" />
-</p>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A84FF,100:6C5CE7&height=210&section=header&text=SHELBY%20RECOVERY%20TOOL&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Windows%20x64%20%E2%80%A2%20MediaTek%20Flashing%20%26%20Android%20Recovery&descAlignY=58&descSize=17" width="100%" alt="SHELBY RECOVERY TOOL — Windows x64 • MediaTek Flashing & Android Recovery" />
+</div>
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1200&color=0A84FF&center=true&vCenter=true&width=680&lines=MediaTek%20flashing%20and%20Android%20recovery;Scatter%20firmware%20%E2%80%A2%20Fastboot%20%E2%80%A2%20GSI%20installs;Root%20images%20%E2%80%A2%20Transsion%20debloat;Python%20%E2%80%A2%20PySide6%20%E2%80%A2%2024-check%20self-test" alt="Typing animation" />
+</div>
 
 <h1 align="center">Shelby Recovery Tool 2.2</h1>
 
@@ -10,11 +14,16 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-0078D4?style=flat-square" alt="Windows 10/11 x64" />
-  <img src="https://img.shields.io/badge/python-3.11%2B-3776AB?style=flat-square" alt="Python 3.11+" />
-  <img src="https://img.shields.io/badge/GUI-PySide6-41CD52?style=flat-square" alt="PySide6" />
-  <img src="https://img.shields.io/badge/build-PyInstaller-FFD43B?style=flat-square" alt="PyInstaller" />
-  <img src="https://img.shields.io/badge/license-MIT-2ea44f?style=flat-square" alt="MIT license" />
+  <img src="https://img.shields.io/badge/Windows%2010%2F11%20x64-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10/11 x64" />
+  <img src="https://img.shields.io/badge/Python%203.11%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.11+" />
+  <img src="https://img.shields.io/badge/PySide6-41CD52?style=for-the-badge&logo=qt&logoColor=white" alt="PySide6" />
+  <img src="https://img.shields.io/badge/PyInstaller-FFD43B?style=for-the-badge&logo=python&logoColor=black" alt="PyInstaller" />
+  <img src="https://img.shields.io/badge/Version%202.2-0A84FF?style=for-the-badge&logo=statuspage&logoColor=white" alt="Version 2.2" />
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-2EA44F?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="MIT license" /></a>
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/shelby_flash_loaded.png" alt="Shelby Recovery Tool 2.2: scatter firmware loaded with the partition table and flash controls" width="860" />
 </p>
 
 <p align="center">
